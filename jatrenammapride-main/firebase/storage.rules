@@ -1,0 +1,11 @@
+rules_version = '2';
+
+// MVP: anyone can read the public map; anyone can overwrite uploads — lock down with Auth before production.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /maps/{fileName} {
+      allow read: if true;
+      allow write: if true;
+    }
+  }
+}

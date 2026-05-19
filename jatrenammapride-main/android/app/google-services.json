@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "1016901424272",
+    "project_id": "gcp-yaj",
+    "storage_bucket": "gcp-yaj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016901424272:android:d81b6f4dfe5e9c3cda3415",
+        "android_client_info": {
+          "package_name": "com.jatre.namma"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1016901424272-q81e5demdt8eiirqr83h6km8ps25cfph.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-cCGWWRlihIpTjv6GD7tv9eIdPg13DBA"
+        },
+        {
+          "current_key": "AIzaSyDfp7EX1O2vLfJ3hHU60pWenenf5OrFZrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1016901424272-q81e5demdt8eiirqr83h6km8ps25cfph.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016901424272:android:27bd6473871354ebda3415",
+        "android_client_info": {
+          "package_name": "com.nammamistri.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1016901424272-i8cujfqjnmb6avn7v66pj0qa7o5cfbdv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nammamistri.app",
+            "certificate_hash": "a3a40571668bb6513394de412579b3314ac79fe5"
+          }
+        },
+        {
+          "client_id": "1016901424272-q81e5demdt8eiirqr83h6km8ps25cfph.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-cCGWWRlihIpTjv6GD7tv9eIdPg13DBA"
+        },
+        {
+          "current_key": "AIzaSyDfp7EX1O2vLfJ3hHU60pWenenf5OrFZrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1016901424272-q81e5demdt8eiirqr83h6km8ps25cfph.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
